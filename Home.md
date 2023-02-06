@@ -1,5 +1,3 @@
-# SPRYG DOCS
-
 Welcome! You've reached the Spryg docs.
 
 Here's a basic rundown of how Spryg works.
