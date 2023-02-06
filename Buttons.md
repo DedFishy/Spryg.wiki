@@ -10,6 +10,7 @@ With that in mind, you only use one function for the buttons: `spryg.get_button`
 This takes one argument that's the button ID, which is the letter name of one of the buttons. It returns a boolean that represents whether the button is currently pressed down. Very simple.
 
 Some example usage:
+
 `game.py`
 ```python
 def run(spryg):
