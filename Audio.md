@@ -7,6 +7,7 @@ make_tone takes a given frequency and outputs a tone at that frequency. I'd reco
 play_audio takes two arguments, which are the aforementioned tone outputted by make_tone, and an amount of time to play it (in milliseconds). Currently, play_audio is blocking, and you'll have to see for yourself whether or not it's thread safe.
 
 Here's a simple audio playback example:
+
 `game.py`
 ```python
 def run(spryg):
